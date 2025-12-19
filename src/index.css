@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  --black: #000000;
+  --text: #121212;
+  --white: #f6f6f6;
+  --grey: #888888;
+  --grey2: #b0b0b0;
+  --grey3: #e7e7e7;
+
+  /* Category Colors */
+  --dirty: #ff3b6a;
+  --ice: #009ffd;
+  --ladies: #c77dff;
+  --boys: #ffb800;
+  --love: #ff4d4d;
+
+  --font-family: "Inter", sans-serif;
+}
+
+body, .page {
+  margin: 0;
+  padding: 0;
+  background: var(--black);
+  color: var(--white);
+  font-family: var( --font-family);
+}
