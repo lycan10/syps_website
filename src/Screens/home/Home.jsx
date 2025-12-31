@@ -117,6 +117,9 @@ export default function Home() {
           <p onClick={() => window.location.href = "/terms"}>Terms & Conditions</p>
 
         </div>
+        <p style={{marginTop: '3rem'}}>
+  © {new Date().getFullYear()} Narroway LLC. All rights reserved.
+</p>
 
 
       </section>
